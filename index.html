@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUNDO YAMAHA</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="img/yamaha-logo-transparent-free-png.webp" alt="Logo Yamaha" width="80">
+      </a>
+      <h1 class="text-white ms-3">Mundo Yamaha</h1>
+      <div class="ms-auto">
+        <a href="#" class="btn btn-danger mx-2">Inicio</a>
+        <a href="#" class="btn btn-danger mx-2">Motos</a>
+        <a href="#" class="btn btn-danger mx-2">Nosotros</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container my-5">
+    <h2 class="text-center text-danger mb-3">Historia de Yamaha</h2>
+    <p class="text-center">
+      Yamaha Motor Company fue fundada en 1955 en Japón. Desde entonces, se ha consolidado como una de las marcas
+      de motocicletas más importantes del mundo, destacándose por su innovación, calidad y pasión por el motociclismo.
+      Con un legado de más de medio siglo, Yamaha ha sido pionera en el desarrollo de motos deportivas, urbanas y de
+      alto cilindraje, ofreciendo siempre velocidad, seguridad y estilo.
+    </p>
+    
+   
+    <div class="text-center my-4">
+      <video src="./img/vdyamaha.mp4" height="300" controls autoplay muted loop></video>
+    </div>
+  </section>
+
+  
+  <div class="container text-center my-5">
+    <h2 class="text-danger">MOTOS DISPONIBLES</h2>
+
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./img/Tmax.png" class="d-block w-100" alt="Tmax">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>TMAX</h3>
+            <p>Máxima potencia y diseño</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="https://www.incolmotos-yamaha.com.co/wp-content/uploads/2024/08/XMAXREDDISH_carrusel.png" class="d-block w-100" alt="XMAX">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>XMAX</h3>
+            <p>Diseño urbano premium</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="https://www.incolmotos-yamaha.com.co/wp-content/uploads/2024/05/aerox155_carrusel-1.png" class="d-block w-100" alt="Aerox">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>AEROX 155</h3> 
+            <p>Deportiva y ágil</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="img/tracer_2025.png" class="d-block w-100" alt="Tracer">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Tracer 2025</h3>
+            <p>Aventura sin límites</p>
+          </div>
+        </div>
+      </div>
+
+     
+      <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+
+  <section class="container my-5">
+    <h2 class="text-center text-danger mb-4">Motos en Exhibición</h2>
+    <div class="row g-4">
+      
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="img/Tmax.png" class="card-img-top" alt="Yamaha Tmax">
+          <div class="card-body text-center">
+            <h5 class="card-title">Yamaha TMAX</h5>
+            <p class="card-text">Potencia y comodidad para la ciudad y carretera.</p>
+            <a href="#" class="btn btn-danger">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://www.incolmotos-yamaha.com.co/wp-content/uploads/2024/08/XMAXREDDISH_carrusel.png" class="card-img-top" alt="Yamaha XMAX">
+          <div class="card-body text-center">
+            <h5 class="card-title">Yamaha XMAX</h5>
+            <p class="card-text">Diseño premium y estilo deportivo para la ciudad.</p>
+            <a href="#" class="btn btn-danger">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="https://www.incolmotos-yamaha.com.co/wp-content/uploads/2024/05/aerox155_carrusel-1.png" class="card-img-top" alt="Yamaha Aerox 155">
+          <div class="card-body text-center">
+            <h5 class="card-title">Yamaha Aerox 155</h5>
+            <p class="card-text">Ágil y deportiva, perfecta para quienes buscan emoción.</p>
+            <a href="#" class="btn btn-danger">Comprar</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+ 
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-1">© 2025 Mundo Yamaha</p>
+    <p class="mb-0">MUNDO YAMAHA DAVINSON ORTIZ 🏍️</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

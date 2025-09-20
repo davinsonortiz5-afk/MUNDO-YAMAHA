@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Escritorio/beggin"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Politecnico mayor"
+	}
+}
